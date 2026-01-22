@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+
+body {
+    font-family: "Jersey 10", sans-serif;
+    font-size: 25px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../img/fundo.png) no-repeat center center;
+    background-size: cover;
+    color: #ffffff;
+}
+
+section {
+    min-width: 100%;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input {
+    height: 25px;
+    padding-left: 10px;
+    border-radius: 5px;
+    border: 2px solid #4883d1;
+}
+
+#enviar {
+    font-family: "Jersey 10", sans-serif;
+    font-size: 25px;
+    height: 40px;
+    width: 150px;
+    margin-left: 400px;
+    border: 2px solid rgb(146, 47, 47);
+    background: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#enviar:hover {
+    background: transparent;
+    color: #fff;
+}
+
+#resultado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10%;
+}
+
+#resultado button {
+    font-family: "Jersey 10", sans-serif;
+    font-size: 25px;
+    height: 30px;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    z-index: 2;
+}
+
+#resultado button:hover {
+    border: none;
+    background: transparent;
+    color: #fff;
+}
+
+#resultado p {
+    padding: 5px;
+    border-radius: 5px;
+    background: #f1f1f181;
+    color: rgba(0, 0, 0);
+    text-align: center;
+    font-size: 40px;
+}
+
+#heroImage {
+    width: 500px;
+    border-radius: 50px;
+    background: #0000007e;
+}
+
+#quantVitorias{
+    z-index: 0;
+}
+
+#quantDerrotas{
+    z-index: 1;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- Diz qual "alfabeto" o site vai usar. -->
+    <meta charset="UTF-8">
+    <!-- Faz o site se adaptar ao tamanho da tela. -->
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <!-- Um recado especial para o navegador Internet Explorer (aquele antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!-- Esse faz o contrário: manda o site rodar como se fosse o Internet Explorer 7 (bem antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=7">
+    <!-- É um resumão do site. -->
+    <meta name="description" content="">
+    <!-- Uma lista de palavras-chave para ajudar o Google a entender sobre o que é o site. -->
+    <meta name="keywords" content="">
+    <!-- Diz quem criou o site. -->
+    <meta name="author" content="Pedro Alves">
+    <!-- Um recado para os robôs do Google. -->
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Calculadora de partidas Rankeadas</title>
+</head>
+
+<body>
+    <section id="form">
+        <form action="" method="get" id="formPartidas">
+            <label for="quantVitorias">Digite sua quantidade de vitória em partidas rankeadas:</label>
+            <input type="number" name="quantVitorias" id="quantVitorias" autofocus placeholder="5 (número de vitorias)">
+
+            <label for="quantDerrotas">Digite sua quantidade de derrotas nas partidas rankeadas:</label>
+            <input type="number" name="quantDerrotas" id="quantDerrotas">
+
+            <input onclick="mensagem()" type="button" value="Consultar" id="enviar">
+        </form>
+    </section>
+
+    <div id="resultado">
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
